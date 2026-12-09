@@ -1,455 +1,497 @@
 {
-  "fetched_at": "2026-12-08T20:18:18.618148Z",
+  "fetched_at": "2026-12-09T23:24:21.731548Z",
   "source": {
     "name": "Columbus Micromobility Data \u2014 Vehicle Pileups",
     "data_url": "https://raw.githubusercontent.com/steveneedham/columbus-micromobility-data/main/data-pileup-history.json",
     "mode": "read-only"
   },
   "summary": {
-    "total_pileups_detected": 1145,
-    "active_pileup_count": 21,
-    "total_vehicles_in_pileups": 5992,
-    "avg_vehicles_per_pileup": 5.2,
+    "total_pileups_detected": 1147,
+    "active_pileup_count": 24,
+    "total_vehicles_in_pileups": 6073,
+    "avg_vehicles_per_pileup": 5.3,
     "companies_involved": {
-      "Spin": 1145,
-      "Veo": 1145
+      "Spin": 1147,
+      "Veo": 1147
     }
   },
   "active_pileups": [
     {
-      "id": "PILEUP-0013",
-      "lat": 39.96597527619048,
-      "lng": -83.00143178571429,
-      "vehicle_count": 7,
-      "companies": [
-        "Spin",
-        "Veo"
-      ],
-      "first_detected_at": "2026-02-26T18:31:58+00:00",
-      "last_seen_at": "2026-12-08T20:13:12+00:00",
-      "snapshot_count": 104,
-      "active": true
-    },
-    {
-      "id": "PILEUP-0023",
-      "lat": 40.00390387272727,
-      "lng": -83.01302840606061,
-      "vehicle_count": 11,
-      "companies": [
-        "Spin",
-        "Veo"
-      ],
-      "first_detected_at": "2026-02-26T18:31:58+00:00",
-      "last_seen_at": "2026-12-08T20:13:12+00:00",
-      "snapshot_count": 378,
-      "active": true
-    },
-    {
-      "id": "PILEUP-0036",
-      "lat": 39.99689161666667,
-      "lng": -83.01969085,
-      "vehicle_count": 4,
-      "companies": [
-        "Spin",
-        "Veo"
-      ],
-      "first_detected_at": "2026-02-26T18:31:58+00:00",
-      "last_seen_at": "2026-12-08T20:13:12+00:00",
-      "snapshot_count": 54,
-      "active": true
-    },
-    {
-      "id": "PILEUP-0066",
-      "lat": 39.957453438175804,
-      "lng": -83.0113456793516,
-      "vehicle_count": 11,
-      "companies": [
-        "Spin",
-        "Veo"
-      ],
-      "first_detected_at": "2026-03-12T01:18:56+00:00",
-      "last_seen_at": "2026-12-08T20:13:12+00:00",
-      "snapshot_count": 606,
-      "active": true
-    },
-    {
-      "id": "PILEUP-0124",
-      "lat": 39.951349973333336,
-      "lng": -82.97916325000001,
+      "id": "PILEUP-0010",
+      "lat": 40.00349124666666,
+      "lng": -83.01576484666666,
       "vehicle_count": 5,
       "companies": [
         "Spin",
         "Veo"
       ],
+      "first_detected_at": "2026-02-26T18:31:58+00:00",
+      "last_seen_at": "2026-12-09T23:19:11+00:00",
+      "snapshot_count": 185,
+      "active": true
+    },
+    {
+      "id": "PILEUP-0016",
+      "lat": 40.001927916666666,
+      "lng": -83.01308451666667,
+      "vehicle_count": 6,
+      "companies": [
+        "Spin",
+        "Veo"
+      ],
+      "first_detected_at": "2026-02-26T18:31:58+00:00",
+      "last_seen_at": "2026-12-09T23:19:11+00:00",
+      "snapshot_count": 126,
+      "active": true
+    },
+    {
+      "id": "PILEUP-0023",
+      "lat": 40.003894144,
+      "lng": -83.01293793199999,
+      "vehicle_count": 25,
+      "companies": [
+        "Spin",
+        "Veo"
+      ],
+      "first_detected_at": "2026-02-26T18:31:58+00:00",
+      "last_seen_at": "2026-12-09T23:19:11+00:00",
+      "snapshot_count": 384,
+      "active": true
+    },
+    {
+      "id": "PILEUP-0059",
+      "lat": 40.00244845,
+      "lng": -83.014192475,
+      "vehicle_count": 4,
+      "companies": [
+        "Spin",
+        "Veo"
+      ],
+      "first_detected_at": "2026-03-12T01:18:56+00:00",
+      "last_seen_at": "2026-12-09T23:19:11+00:00",
+      "snapshot_count": 55,
+      "active": true
+    },
+    {
+      "id": "PILEUP-0066",
+      "lat": 39.957440908024694,
+      "lng": -83.01137429197532,
+      "vehicle_count": 27,
+      "companies": [
+        "Spin",
+        "Veo"
+      ],
+      "first_detected_at": "2026-03-12T01:18:56+00:00",
+      "last_seen_at": "2026-12-09T23:19:11+00:00",
+      "snapshot_count": 612,
+      "active": true
+    },
+    {
+      "id": "PILEUP-0116",
+      "lat": 39.95587242857143,
+      "lng": -83.00315007142856,
+      "vehicle_count": 14,
+      "companies": [
+        "Spin",
+        "Veo"
+      ],
       "first_detected_at": "2026-07-07T18:54:11+00:00",
-      "last_seen_at": "2026-12-08T20:13:12+00:00",
-      "snapshot_count": 30,
+      "last_seen_at": "2026-12-09T23:19:11+00:00",
+      "snapshot_count": 317,
       "active": true
     },
     {
       "id": "PILEUP-0216",
-      "lat": 39.9632796,
-      "lng": -82.95324780000001,
+      "lat": 39.963273400000006,
+      "lng": -82.95326460000001,
       "vehicle_count": 5,
       "companies": [
         "Spin",
         "Veo"
       ],
       "first_detected_at": "2026-07-24T01:04:04+00:00",
-      "last_seen_at": "2026-12-08T20:13:12+00:00",
-      "snapshot_count": 258,
+      "last_seen_at": "2026-12-09T23:19:11+00:00",
+      "snapshot_count": 264,
       "active": true
     },
     {
-      "id": "PILEUP-0231",
-      "lat": 39.980022086666665,
-      "lng": -83.0039837,
-      "vehicle_count": 5,
+      "id": "PILEUP-0335",
+      "lat": 39.9787948125,
+      "lng": -83.00414,
+      "vehicle_count": 4,
       "companies": [
         "Spin",
         "Veo"
       ],
-      "first_detected_at": "2026-07-24T01:47:46+00:00",
-      "last_seen_at": "2026-12-08T20:13:12+00:00",
-      "snapshot_count": 20,
+      "first_detected_at": "2026-08-06T06:39:11+00:00",
+      "last_seen_at": "2026-12-09T23:19:11+00:00",
+      "snapshot_count": 164,
       "active": true
     },
     {
-      "id": "PILEUP-0547",
-      "lat": 40.001882599999995,
-      "lng": -83.01428391428571,
-      "vehicle_count": 7,
+      "id": "PILEUP-0392",
+      "lat": 39.968721882222226,
+      "lng": -83.00394096666666,
+      "vehicle_count": 15,
       "companies": [
         "Spin",
         "Veo"
       ],
-      "first_detected_at": "2026-08-26T01:17:45+00:00",
-      "last_seen_at": "2026-12-08T20:13:12+00:00",
-      "snapshot_count": 107,
+      "first_detected_at": "2026-08-12T05:42:31+00:00",
+      "last_seen_at": "2026-12-09T23:19:11+00:00",
+      "snapshot_count": 40,
       "active": true
     },
     {
-      "id": "PILEUP-0553",
-      "lat": 40.00348976666667,
-      "lng": -83.01100041666666,
-      "vehicle_count": 6,
+      "id": "PILEUP-0417",
+      "lat": 39.95890511481482,
+      "lng": -83.024591,
+      "vehicle_count": 9,
       "companies": [
         "Spin",
         "Veo"
       ],
-      "first_detected_at": "2026-08-26T16:47:04+00:00",
-      "last_seen_at": "2026-12-08T20:13:12+00:00",
-      "snapshot_count": 69,
+      "first_detected_at": "2026-08-14T20:23:05+00:00",
+      "last_seen_at": "2026-12-09T23:19:11+00:00",
+      "snapshot_count": 64,
       "active": true
     },
     {
-      "id": "PILEUP-0561",
-      "lat": 40.002068200000004,
-      "lng": -83.01354721666667,
+      "id": "PILEUP-0560",
+      "lat": 40.00199086666667,
+      "lng": -83.01563785,
       "vehicle_count": 6,
       "companies": [
         "Spin",
         "Veo"
       ],
       "first_detected_at": "2026-08-27T15:06:54+00:00",
-      "last_seen_at": "2026-12-08T20:13:12+00:00",
-      "snapshot_count": 167,
+      "last_seen_at": "2026-12-09T23:19:11+00:00",
+      "snapshot_count": 172,
       "active": true
     },
     {
-      "id": "PILEUP-0562",
-      "lat": 40.00362593333333,
-      "lng": -83.01479273333335,
-      "vehicle_count": 6,
+      "id": "PILEUP-0561",
+      "lat": 40.00189580526316,
+      "lng": -83.01371485789475,
+      "vehicle_count": 19,
       "companies": [
         "Spin",
         "Veo"
       ],
-      "first_detected_at": "2026-08-27T19:02:12+00:00",
-      "last_seen_at": "2026-12-08T20:13:12+00:00",
-      "snapshot_count": 132,
+      "first_detected_at": "2026-08-27T15:06:54+00:00",
+      "last_seen_at": "2026-12-09T23:19:11+00:00",
+      "snapshot_count": 172,
       "active": true
     },
     {
       "id": "PILEUP-0585",
-      "lat": 39.99763712222222,
-      "lng": -83.0379482,
-      "vehicle_count": 6,
+      "lat": 39.99760928333333,
+      "lng": -83.03796055000001,
+      "vehicle_count": 4,
       "companies": [
         "Spin",
         "Veo"
       ],
       "first_detected_at": "2026-08-29T05:53:39+00:00",
-      "last_seen_at": "2026-12-08T20:13:12+00:00",
-      "snapshot_count": 91,
+      "last_seen_at": "2026-12-09T23:19:11+00:00",
+      "snapshot_count": 96,
       "active": true
     },
     {
       "id": "PILEUP-0590",
-      "lat": 40.00642557142857,
-      "lng": -83.02297695238096,
-      "vehicle_count": 7,
+      "lat": 40.0064078,
+      "lng": -83.02300033333333,
+      "vehicle_count": 5,
       "companies": [
         "Spin",
         "Veo"
       ],
       "first_detected_at": "2026-08-29T23:56:40+00:00",
-      "last_seen_at": "2026-12-08T20:13:12+00:00",
-      "snapshot_count": 64,
+      "last_seen_at": "2026-12-09T23:19:11+00:00",
+      "snapshot_count": 70,
       "active": true
     },
     {
-      "id": "PILEUP-0616",
-      "lat": 40.00283641666666,
-      "lng": -83.013691525,
-      "vehicle_count": 6,
+      "id": "PILEUP-0604",
+      "lat": 39.998146575,
+      "lng": -83.0324441,
+      "vehicle_count": 4,
       "companies": [
         "Spin",
         "Veo"
       ],
-      "first_detected_at": "2026-08-31T16:05:33+00:00",
-      "last_seen_at": "2026-12-08T20:13:12+00:00",
-      "snapshot_count": 135,
+      "first_detected_at": "2026-08-31T00:15:56+00:00",
+      "last_seen_at": "2026-12-09T23:19:11+00:00",
+      "snapshot_count": 84,
       "active": true
     },
     {
       "id": "PILEUP-0640",
-      "lat": 40.00305215714286,
-      "lng": -83.03273454285714,
+      "lat": 40.003057885714284,
+      "lng": -83.03275884285713,
       "vehicle_count": 7,
       "companies": [
         "Spin",
         "Veo"
       ],
       "first_detected_at": "2026-09-03T22:01:25+00:00",
-      "last_seen_at": "2026-12-08T20:13:12+00:00",
-      "snapshot_count": 81,
+      "last_seen_at": "2026-12-09T23:19:11+00:00",
+      "snapshot_count": 87,
       "active": true
     },
     {
-      "id": "PILEUP-0701",
-      "lat": 39.999819583333334,
-      "lng": -83.00587715,
+      "id": "PILEUP-0707",
+      "lat": 39.99881680833333,
+      "lng": -83.03852437500001,
       "vehicle_count": 4,
       "companies": [
         "Spin",
         "Veo"
       ],
-      "first_detected_at": "2026-09-06T23:34:54+00:00",
-      "last_seen_at": "2026-12-08T20:13:12+00:00",
-      "snapshot_count": 17,
+      "first_detected_at": "2026-09-07T19:36:06+00:00",
+      "last_seen_at": "2026-12-09T23:19:11+00:00",
+      "snapshot_count": 55,
       "active": true
     },
     {
-      "id": "PILEUP-0797",
-      "lat": 39.996382749999995,
-      "lng": -82.99983153333334,
+      "id": "PILEUP-0832",
+      "lat": 40.003437875,
+      "lng": -83.01096257500001,
       "vehicle_count": 4,
       "companies": [
         "Spin",
         "Veo"
       ],
-      "first_detected_at": "2026-09-19T16:32:01+00:00",
-      "last_seen_at": "2026-12-08T20:13:12+00:00",
-      "snapshot_count": 3,
+      "first_detected_at": "2026-09-21T20:16:48+00:00",
+      "last_seen_at": "2026-12-09T23:19:11+00:00",
+      "snapshot_count": 75,
       "active": true
     },
     {
-      "id": "PILEUP-0981",
-      "lat": 40.00215141527777,
-      "lng": -83.01554229166666,
-      "vehicle_count": 12,
+      "id": "PILEUP-0906",
+      "lat": 40.003959928571426,
+      "lng": -83.01449750000002,
+      "vehicle_count": 7,
       "companies": [
         "Spin",
         "Veo"
       ],
-      "first_detected_at": "2026-10-15T19:42:14+00:00",
-      "last_seen_at": "2026-12-08T20:13:12+00:00",
-      "snapshot_count": 105,
+      "first_detected_at": "2026-09-30T20:32:40+00:00",
+      "last_seen_at": "2026-12-09T23:19:11+00:00",
+      "snapshot_count": 84,
+      "active": true
+    },
+    {
+      "id": "PILEUP-1039",
+      "lat": 40.00116887142857,
+      "lng": -83.0118463,
+      "vehicle_count": 7,
+      "companies": [
+        "Spin",
+        "Veo"
+      ],
+      "first_detected_at": "2026-10-28T20:47:03+00:00",
+      "last_seen_at": "2026-12-09T23:19:11+00:00",
+      "snapshot_count": 37,
       "active": true
     },
     {
       "id": "PILEUP-1041",
-      "lat": 40.00284854,
-      "lng": -83.01440302,
+      "lat": 40.00281063999999,
+      "lng": -83.0148159,
       "vehicle_count": 5,
       "companies": [
         "Spin",
         "Veo"
       ],
       "first_detected_at": "2026-10-29T15:09:01+00:00",
-      "last_seen_at": "2026-12-08T20:13:12+00:00",
-      "snapshot_count": 32,
+      "last_seen_at": "2026-12-09T23:19:11+00:00",
+      "snapshot_count": 33,
       "active": true
     },
     {
       "id": "PILEUP-1098",
-      "lat": 40.01588886666667,
-      "lng": -83.03060331666667,
-      "vehicle_count": 6,
+      "lat": 40.0158965125,
+      "lng": -83.03056527499999,
+      "vehicle_count": 8,
       "companies": [
         "Spin",
         "Veo"
       ],
       "first_detected_at": "2026-11-14T11:20:54+00:00",
-      "last_seen_at": "2026-12-08T20:13:12+00:00",
-      "snapshot_count": 111,
+      "last_seen_at": "2026-12-09T23:19:11+00:00",
+      "snapshot_count": 117,
       "active": true
     },
     {
       "id": "PILEUP-1137",
-      "lat": 40.002744680000006,
-      "lng": -83.01547076,
-      "vehicle_count": 5,
-      "companies": [
-        "Spin",
-        "Veo"
-      ],
-      "first_detected_at": "2026-12-03T17:49:05+00:00",
-      "last_seen_at": "2026-12-08T20:13:12+00:00",
-      "snapshot_count": 5,
-      "active": true
-    }
-  ],
-  "recent_pileups": [
-    {
-      "id": "PILEUP-0013",
-      "lat": 39.96597527619048,
-      "lng": -83.00143178571429,
+      "lat": 40.002717700000005,
+      "lng": -83.01551951428571,
       "vehicle_count": 7,
       "companies": [
         "Spin",
         "Veo"
       ],
-      "first_detected_at": "2026-02-26T18:31:58+00:00",
-      "last_seen_at": "2026-12-08T20:13:12+00:00",
-      "snapshot_count": 104,
+      "first_detected_at": "2026-12-03T17:49:05+00:00",
+      "last_seen_at": "2026-12-09T23:19:11+00:00",
+      "snapshot_count": 9,
       "active": true
     },
     {
-      "id": "PILEUP-0023",
-      "lat": 40.00390387272727,
-      "lng": -83.01302840606061,
-      "vehicle_count": 11,
+      "id": "PILEUP-1147",
+      "lat": 39.945827661904765,
+      "lng": -82.99304373333334,
+      "vehicle_count": 7,
       "companies": [
         "Spin",
         "Veo"
       ],
-      "first_detected_at": "2026-02-26T18:31:58+00:00",
-      "last_seen_at": "2026-12-08T20:13:12+00:00",
-      "snapshot_count": 378,
+      "first_detected_at": "2026-12-09T23:19:11+00:00",
+      "last_seen_at": "2026-12-09T23:19:11+00:00",
+      "snapshot_count": 1,
       "active": true
-    },
+    }
+  ],
+  "recent_pileups": [
     {
-      "id": "PILEUP-0036",
-      "lat": 39.99689161666667,
-      "lng": -83.01969085,
-      "vehicle_count": 4,
-      "companies": [
-        "Spin",
-        "Veo"
-      ],
-      "first_detected_at": "2026-02-26T18:31:58+00:00",
-      "last_seen_at": "2026-12-08T20:13:12+00:00",
-      "snapshot_count": 54,
-      "active": true
-    },
-    {
-      "id": "PILEUP-0066",
-      "lat": 39.957453438175804,
-      "lng": -83.0113456793516,
-      "vehicle_count": 11,
-      "companies": [
-        "Spin",
-        "Veo"
-      ],
-      "first_detected_at": "2026-03-12T01:18:56+00:00",
-      "last_seen_at": "2026-12-08T20:13:12+00:00",
-      "snapshot_count": 606,
-      "active": true
-    },
-    {
-      "id": "PILEUP-0124",
-      "lat": 39.951349973333336,
-      "lng": -82.97916325000001,
+      "id": "PILEUP-0010",
+      "lat": 40.00349124666666,
+      "lng": -83.01576484666666,
       "vehicle_count": 5,
       "companies": [
         "Spin",
         "Veo"
       ],
+      "first_detected_at": "2026-02-26T18:31:58+00:00",
+      "last_seen_at": "2026-12-09T23:19:11+00:00",
+      "snapshot_count": 185,
+      "active": true
+    },
+    {
+      "id": "PILEUP-0016",
+      "lat": 40.001927916666666,
+      "lng": -83.01308451666667,
+      "vehicle_count": 6,
+      "companies": [
+        "Spin",
+        "Veo"
+      ],
+      "first_detected_at": "2026-02-26T18:31:58+00:00",
+      "last_seen_at": "2026-12-09T23:19:11+00:00",
+      "snapshot_count": 126,
+      "active": true
+    },
+    {
+      "id": "PILEUP-0023",
+      "lat": 40.003894144,
+      "lng": -83.01293793199999,
+      "vehicle_count": 25,
+      "companies": [
+        "Spin",
+        "Veo"
+      ],
+      "first_detected_at": "2026-02-26T18:31:58+00:00",
+      "last_seen_at": "2026-12-09T23:19:11+00:00",
+      "snapshot_count": 384,
+      "active": true
+    },
+    {
+      "id": "PILEUP-0059",
+      "lat": 40.00244845,
+      "lng": -83.014192475,
+      "vehicle_count": 4,
+      "companies": [
+        "Spin",
+        "Veo"
+      ],
+      "first_detected_at": "2026-03-12T01:18:56+00:00",
+      "last_seen_at": "2026-12-09T23:19:11+00:00",
+      "snapshot_count": 55,
+      "active": true
+    },
+    {
+      "id": "PILEUP-0066",
+      "lat": 39.957440908024694,
+      "lng": -83.01137429197532,
+      "vehicle_count": 27,
+      "companies": [
+        "Spin",
+        "Veo"
+      ],
+      "first_detected_at": "2026-03-12T01:18:56+00:00",
+      "last_seen_at": "2026-12-09T23:19:11+00:00",
+      "snapshot_count": 612,
+      "active": true
+    },
+    {
+      "id": "PILEUP-0116",
+      "lat": 39.95587242857143,
+      "lng": -83.00315007142856,
+      "vehicle_count": 14,
+      "companies": [
+        "Spin",
+        "Veo"
+      ],
       "first_detected_at": "2026-07-07T18:54:11+00:00",
-      "last_seen_at": "2026-12-08T20:13:12+00:00",
-      "snapshot_count": 30,
+      "last_seen_at": "2026-12-09T23:19:11+00:00",
+      "snapshot_count": 317,
       "active": true
     },
     {
       "id": "PILEUP-0216",
-      "lat": 39.9632796,
-      "lng": -82.95324780000001,
+      "lat": 39.963273400000006,
+      "lng": -82.95326460000001,
       "vehicle_count": 5,
       "companies": [
         "Spin",
         "Veo"
       ],
       "first_detected_at": "2026-07-24T01:04:04+00:00",
-      "last_seen_at": "2026-12-08T20:13:12+00:00",
-      "snapshot_count": 258,
+      "last_seen_at": "2026-12-09T23:19:11+00:00",
+      "snapshot_count": 264,
       "active": true
     },
     {
-      "id": "PILEUP-0231",
-      "lat": 39.980022086666665,
-      "lng": -83.0039837,
-      "vehicle_count": 5,
+      "id": "PILEUP-0335",
+      "lat": 39.9787948125,
+      "lng": -83.00414,
+      "vehicle_count": 4,
       "companies": [
         "Spin",
         "Veo"
       ],
-      "first_detected_at": "2026-07-24T01:47:46+00:00",
-      "last_seen_at": "2026-12-08T20:13:12+00:00",
-      "snapshot_count": 20,
+      "first_detected_at": "2026-08-06T06:39:11+00:00",
+      "last_seen_at": "2026-12-09T23:19:11+00:00",
+      "snapshot_count": 164,
       "active": true
     },
     {
-      "id": "PILEUP-0547",
-      "lat": 40.001882599999995,
-      "lng": -83.01428391428571,
-      "vehicle_count": 7,
+      "id": "PILEUP-0392",
+      "lat": 39.968721882222226,
+      "lng": -83.00394096666666,
+      "vehicle_count": 15,
       "companies": [
         "Spin",
         "Veo"
       ],
-      "first_detected_at": "2026-08-26T01:17:45+00:00",
-      "last_seen_at": "2026-12-08T20:13:12+00:00",
-      "snapshot_count": 107,
+      "first_detected_at": "2026-08-12T05:42:31+00:00",
+      "last_seen_at": "2026-12-09T23:19:11+00:00",
+      "snapshot_count": 40,
       "active": true
     },
     {
-      "id": "PILEUP-0553",
-      "lat": 40.00348976666667,
-      "lng": -83.01100041666666,
-      "vehicle_count": 6,
+      "id": "PILEUP-0417",
+      "lat": 39.95890511481482,
+      "lng": -83.024591,
+      "vehicle_count": 9,
       "companies": [
         "Spin",
         "Veo"
       ],
-      "first_detected_at": "2026-08-26T16:47:04+00:00",
-      "last_seen_at": "2026-12-08T20:13:12+00:00",
-      "snapshot_count": 69,
-      "active": true
-    },
-    {
-      "id": "PILEUP-0561",
-      "lat": 40.002068200000004,
-      "lng": -83.01354721666667,
-      "vehicle_count": 6,
-      "companies": [
-        "Spin",
-        "Veo"
-      ],
-      "first_detected_at": "2026-08-27T15:06:54+00:00",
-      "last_seen_at": "2026-12-08T20:13:12+00:00",
-      "snapshot_count": 167,
+      "first_detected_at": "2026-08-14T20:23:05+00:00",
+      "last_seen_at": "2026-12-09T23:19:11+00:00",
+      "snapshot_count": 64,
       "active": true
     }
   ],
@@ -582,17 +624,17 @@
     },
     {
       "id": "PILEUP-0010",
-      "lat": 40.00354121428571,
-      "lng": -83.01580220476191,
-      "vehicle_count": 7,
+      "lat": 40.00349124666666,
+      "lng": -83.01576484666666,
+      "vehicle_count": 5,
       "companies": [
         "Spin",
         "Veo"
       ],
       "first_detected_at": "2026-02-26T18:31:58+00:00",
-      "last_seen_at": "2026-12-07T21:40:58+00:00",
-      "snapshot_count": 180,
-      "active": false
+      "last_seen_at": "2026-12-09T23:19:11+00:00",
+      "snapshot_count": 185,
+      "active": true
     },
     {
       "id": "PILEUP-0011",
@@ -624,17 +666,17 @@
     },
     {
       "id": "PILEUP-0013",
-      "lat": 39.96597527619048,
-      "lng": -83.00143178571429,
-      "vehicle_count": 7,
+      "lat": 39.96597055555555,
+      "lng": -83.00153404999999,
+      "vehicle_count": 6,
       "companies": [
         "Spin",
         "Veo"
       ],
       "first_detected_at": "2026-02-26T18:31:58+00:00",
-      "last_seen_at": "2026-12-08T20:13:12+00:00",
-      "snapshot_count": 104,
-      "active": true
+      "last_seen_at": "2026-12-09T17:46:51+00:00",
+      "snapshot_count": 109,
+      "active": false
     },
     {
       "id": "PILEUP-0014",
@@ -666,17 +708,17 @@
     },
     {
       "id": "PILEUP-0016",
-      "lat": 40.001880140000004,
-      "lng": -83.01299674,
-      "vehicle_count": 5,
+      "lat": 40.001927916666666,
+      "lng": -83.01308451666667,
+      "vehicle_count": 6,
       "companies": [
         "Spin",
         "Veo"
       ],
       "first_detected_at": "2026-02-26T18:31:58+00:00",
-      "last_seen_at": "2026-12-03T21:23:52+00:00",
-      "snapshot_count": 125,
-      "active": false
+      "last_seen_at": "2026-12-09T23:19:11+00:00",
+      "snapshot_count": 126,
+      "active": true
     },
     {
       "id": "PILEUP-0017",
@@ -764,16 +806,16 @@
     },
     {
       "id": "PILEUP-0023",
-      "lat": 40.00390387272727,
-      "lng": -83.01302840606061,
-      "vehicle_count": 11,
+      "lat": 40.003894144,
+      "lng": -83.01293793199999,
+      "vehicle_count": 25,
       "companies": [
         "Spin",
         "Veo"
       ],
       "first_detected_at": "2026-02-26T18:31:58+00:00",
-      "last_seen_at": "2026-12-08T20:13:12+00:00",
-      "snapshot_count": 378,
+      "last_seen_at": "2026-12-09T23:19:11+00:00",
+      "snapshot_count": 384,
       "active": true
     },
     {
@@ -904,16 +946,16 @@
     },
     {
       "id": "PILEUP-0033",
-      "lat": 40.002024125,
-      "lng": -83.0161527625,
-      "vehicle_count": 8,
+      "lat": 40.00211458888889,
+      "lng": -83.01623855555555,
+      "vehicle_count": 9,
       "companies": [
         "Spin",
         "Veo"
       ],
       "first_detected_at": "2026-02-26T18:31:58+00:00",
-      "last_seen_at": "2026-12-08T04:48:22+00:00",
-      "snapshot_count": 232,
+      "last_seen_at": "2026-12-09T17:46:51+00:00",
+      "snapshot_count": 233,
       "active": false
     },
     {
@@ -956,7 +998,7 @@
       "first_detected_at": "2026-02-26T18:31:58+00:00",
       "last_seen_at": "2026-12-08T20:13:12+00:00",
       "snapshot_count": 54,
-      "active": true
+      "active": false
     },
     {
       "id": "PILEUP-0037",
@@ -1268,17 +1310,17 @@
     },
     {
       "id": "PILEUP-0059",
-      "lat": 40.002226275,
-      "lng": -83.01418397500001,
+      "lat": 40.00244845,
+      "lng": -83.014192475,
       "vehicle_count": 4,
       "companies": [
         "Spin",
         "Veo"
       ],
       "first_detected_at": "2026-03-12T01:18:56+00:00",
-      "last_seen_at": "2026-11-18T06:10:31+00:00",
-      "snapshot_count": 54,
-      "active": false
+      "last_seen_at": "2026-12-09T23:19:11+00:00",
+      "snapshot_count": 55,
+      "active": true
     },
     {
       "id": "PILEUP-0060",
@@ -1366,16 +1408,16 @@
     },
     {
       "id": "PILEUP-0066",
-      "lat": 39.957453438175804,
-      "lng": -83.0113456793516,
-      "vehicle_count": 11,
+      "lat": 39.957440908024694,
+      "lng": -83.01137429197532,
+      "vehicle_count": 27,
       "companies": [
         "Spin",
         "Veo"
       ],
       "first_detected_at": "2026-03-12T01:18:56+00:00",
-      "last_seen_at": "2026-12-08T20:13:12+00:00",
-      "snapshot_count": 606,
+      "last_seen_at": "2026-12-09T23:19:11+00:00",
+      "snapshot_count": 612,
       "active": true
     },
     {
@@ -2066,17 +2108,17 @@
     },
     {
       "id": "PILEUP-0116",
-      "lat": 39.95589056250001,
-      "lng": -83.00313556250002,
-      "vehicle_count": 16,
+      "lat": 39.95587242857143,
+      "lng": -83.00315007142856,
+      "vehicle_count": 14,
       "companies": [
         "Spin",
         "Veo"
       ],
       "first_detected_at": "2026-07-07T18:54:11+00:00",
-      "last_seen_at": "2026-12-08T15:21:43+00:00",
-      "snapshot_count": 316,
-      "active": false
+      "last_seen_at": "2026-12-09T23:19:11+00:00",
+      "snapshot_count": 317,
+      "active": true
     },
     {
       "id": "PILEUP-0117",
@@ -2188,7 +2230,7 @@
       "first_detected_at": "2026-07-07T18:54:11+00:00",
       "last_seen_at": "2026-12-08T20:13:12+00:00",
       "snapshot_count": 30,
-      "active": true
+      "active": false
     },
     {
       "id": "PILEUP-0125",
@@ -2500,16 +2542,16 @@
     },
     {
       "id": "PILEUP-0147",
-      "lat": 39.99396805,
-      "lng": -83.00682150833333,
-      "vehicle_count": 4,
+      "lat": 39.994151306666666,
+      "lng": -83.00690654,
+      "vehicle_count": 5,
       "companies": [
         "Spin",
         "Veo"
       ],
       "first_detected_at": "2026-07-09T12:36:44+00:00",
-      "last_seen_at": "2026-12-07T03:04:19+00:00",
-      "snapshot_count": 145,
+      "last_seen_at": "2026-12-09T04:27:38+00:00",
+      "snapshot_count": 146,
       "active": false
     },
     {
@@ -3466,16 +3508,16 @@
     },
     {
       "id": "PILEUP-0216",
-      "lat": 39.9632796,
-      "lng": -82.95324780000001,
+      "lat": 39.963273400000006,
+      "lng": -82.95326460000001,
       "vehicle_count": 5,
       "companies": [
         "Spin",
         "Veo"
       ],
       "first_detected_at": "2026-07-24T01:04:04+00:00",
-      "last_seen_at": "2026-12-08T20:13:12+00:00",
-      "snapshot_count": 258,
+      "last_seen_at": "2026-12-09T23:19:11+00:00",
+      "snapshot_count": 264,
       "active": true
     },
     {
@@ -3676,17 +3718,17 @@
     },
     {
       "id": "PILEUP-0231",
-      "lat": 39.980022086666665,
-      "lng": -83.0039837,
-      "vehicle_count": 5,
+      "lat": 39.98005294166666,
+      "lng": -83.00405385555555,
+      "vehicle_count": 6,
       "companies": [
         "Spin",
         "Veo"
       ],
       "first_detected_at": "2026-07-24T01:47:46+00:00",
-      "last_seen_at": "2026-12-08T20:13:12+00:00",
-      "snapshot_count": 20,
-      "active": true
+      "last_seen_at": "2026-12-09T04:27:38+00:00",
+      "snapshot_count": 21,
+      "active": false
     },
     {
       "id": "PILEUP-0232",
@@ -5132,17 +5174,17 @@
     },
     {
       "id": "PILEUP-0335",
-      "lat": 39.97883641,
-      "lng": -83.00414736,
-      "vehicle_count": 5,
+      "lat": 39.9787948125,
+      "lng": -83.00414,
+      "vehicle_count": 4,
       "companies": [
         "Spin",
         "Veo"
       ],
       "first_detected_at": "2026-08-06T06:39:11+00:00",
-      "last_seen_at": "2026-11-29T05:55:04+00:00",
-      "snapshot_count": 162,
-      "active": false
+      "last_seen_at": "2026-12-09T23:19:11+00:00",
+      "snapshot_count": 164,
+      "active": true
     },
     {
       "id": "PILEUP-0336",
@@ -5930,17 +5972,17 @@
     },
     {
       "id": "PILEUP-0392",
-      "lat": 39.96897082666667,
-      "lng": -83.00352826,
-      "vehicle_count": 5,
+      "lat": 39.968721882222226,
+      "lng": -83.00394096666666,
+      "vehicle_count": 15,
       "companies": [
         "Spin",
         "Veo"
       ],
       "first_detected_at": "2026-08-12T05:42:31+00:00",
-      "last_seen_at": "2026-12-08T10:00:44+00:00",
-      "snapshot_count": 38,
-      "active": false
+      "last_seen_at": "2026-12-09T23:19:11+00:00",
+      "snapshot_count": 40,
+      "active": true
     },
     {
       "id": "PILEUP-0393",
@@ -6280,17 +6322,17 @@
     },
     {
       "id": "PILEUP-0417",
-      "lat": 39.958922473333324,
-      "lng": -83.02461478,
-      "vehicle_count": 10,
+      "lat": 39.95890511481482,
+      "lng": -83.024591,
+      "vehicle_count": 9,
       "companies": [
         "Spin",
         "Veo"
       ],
       "first_detected_at": "2026-08-14T20:23:05+00:00",
-      "last_seen_at": "2026-11-29T05:55:04+00:00",
-      "snapshot_count": 59,
-      "active": false
+      "last_seen_at": "2026-12-09T23:19:11+00:00",
+      "snapshot_count": 64,
+      "active": true
     },
     {
       "id": "PILEUP-0418",
@@ -8100,17 +8142,17 @@
     },
     {
       "id": "PILEUP-0547",
-      "lat": 40.001882599999995,
-      "lng": -83.01428391428571,
-      "vehicle_count": 7,
+      "lat": 40.00177349761905,
+      "lng": -83.01420813214285,
+      "vehicle_count": 14,
       "companies": [
         "Spin",
         "Veo"
       ],
       "first_detected_at": "2026-08-26T01:17:45+00:00",
-      "last_seen_at": "2026-12-08T20:13:12+00:00",
-      "snapshot_count": 107,
-      "active": true
+      "last_seen_at": "2026-12-09T17:46:51+00:00",
+      "snapshot_count": 110,
+      "active": false
     },
     {
       "id": "PILEUP-0548",
@@ -8184,17 +8226,17 @@
     },
     {
       "id": "PILEUP-0553",
-      "lat": 40.00348976666667,
-      "lng": -83.01100041666666,
+      "lat": 40.0034753,
+      "lng": -83.01105608333333,
       "vehicle_count": 6,
       "companies": [
         "Spin",
         "Veo"
       ],
       "first_detected_at": "2026-08-26T16:47:04+00:00",
-      "last_seen_at": "2026-12-08T20:13:12+00:00",
-      "snapshot_count": 69,
-      "active": true
+      "last_seen_at": "2026-12-09T04:27:38+00:00",
+      "snapshot_count": 71,
+      "active": false
     },
     {
       "id": "PILEUP-0554",
@@ -8268,59 +8310,59 @@
     },
     {
       "id": "PILEUP-0559",
-      "lat": 40.006064625,
-      "lng": -83.008915275,
-      "vehicle_count": 4,
+      "lat": 40.00587764000001,
+      "lng": -83.00899882,
+      "vehicle_count": 5,
       "companies": [
         "Spin",
         "Veo"
       ],
       "first_detected_at": "2026-08-27T15:06:54+00:00",
-      "last_seen_at": "2026-12-08T15:21:43+00:00",
-      "snapshot_count": 40,
+      "last_seen_at": "2026-12-09T17:46:51+00:00",
+      "snapshot_count": 41,
       "active": false
     },
     {
       "id": "PILEUP-0560",
-      "lat": 40.00186351111111,
-      "lng": -83.01563343333333,
+      "lat": 40.00199086666667,
+      "lng": -83.01563785,
+      "vehicle_count": 6,
+      "companies": [
+        "Spin",
+        "Veo"
+      ],
+      "first_detected_at": "2026-08-27T15:06:54+00:00",
+      "last_seen_at": "2026-12-09T23:19:11+00:00",
+      "snapshot_count": 172,
+      "active": true
+    },
+    {
+      "id": "PILEUP-0561",
+      "lat": 40.00189580526316,
+      "lng": -83.01371485789475,
+      "vehicle_count": 19,
+      "companies": [
+        "Spin",
+        "Veo"
+      ],
+      "first_detected_at": "2026-08-27T15:06:54+00:00",
+      "last_seen_at": "2026-12-09T23:19:11+00:00",
+      "snapshot_count": 172,
+      "active": true
+    },
+    {
+      "id": "PILEUP-0562",
+      "lat": 40.00368411111111,
+      "lng": -83.01466207407407,
       "vehicle_count": 9,
       "companies": [
         "Spin",
         "Veo"
       ],
-      "first_detected_at": "2026-08-27T15:06:54+00:00",
-      "last_seen_at": "2026-12-05T03:25:22+00:00",
-      "snapshot_count": 171,
-      "active": false
-    },
-    {
-      "id": "PILEUP-0561",
-      "lat": 40.002068200000004,
-      "lng": -83.01354721666667,
-      "vehicle_count": 6,
-      "companies": [
-        "Spin",
-        "Veo"
-      ],
-      "first_detected_at": "2026-08-27T15:06:54+00:00",
-      "last_seen_at": "2026-12-08T20:13:12+00:00",
-      "snapshot_count": 167,
-      "active": true
-    },
-    {
-      "id": "PILEUP-0562",
-      "lat": 40.00362593333333,
-      "lng": -83.01479273333335,
-      "vehicle_count": 6,
-      "companies": [
-        "Spin",
-        "Veo"
-      ],
       "first_detected_at": "2026-08-27T19:02:12+00:00",
-      "last_seen_at": "2026-12-08T20:13:12+00:00",
-      "snapshot_count": 132,
-      "active": true
+      "last_seen_at": "2026-12-09T09:58:08+00:00",
+      "snapshot_count": 136,
+      "active": false
     },
     {
       "id": "PILEUP-0563",
@@ -8632,16 +8674,16 @@
     },
     {
       "id": "PILEUP-0585",
-      "lat": 39.99763712222222,
-      "lng": -83.0379482,
-      "vehicle_count": 6,
+      "lat": 39.99760928333333,
+      "lng": -83.03796055000001,
+      "vehicle_count": 4,
       "companies": [
         "Spin",
         "Veo"
       ],
       "first_detected_at": "2026-08-29T05:53:39+00:00",
-      "last_seen_at": "2026-12-08T20:13:12+00:00",
-      "snapshot_count": 91,
+      "last_seen_at": "2026-12-09T23:19:11+00:00",
+      "snapshot_count": 96,
       "active": true
     },
     {
@@ -8702,16 +8744,16 @@
     },
     {
       "id": "PILEUP-0590",
-      "lat": 40.00642557142857,
-      "lng": -83.02297695238096,
-      "vehicle_count": 7,
+      "lat": 40.0064078,
+      "lng": -83.02300033333333,
+      "vehicle_count": 5,
       "companies": [
         "Spin",
         "Veo"
       ],
       "first_detected_at": "2026-08-29T23:56:40+00:00",
-      "last_seen_at": "2026-12-08T20:13:12+00:00",
-      "snapshot_count": 64,
+      "last_seen_at": "2026-12-09T23:19:11+00:00",
+      "snapshot_count": 70,
       "active": true
     },
     {
@@ -8898,17 +8940,17 @@
     },
     {
       "id": "PILEUP-0604",
-      "lat": 39.998150216666666,
-      "lng": -83.03245815833333,
+      "lat": 39.998146575,
+      "lng": -83.0324441,
       "vehicle_count": 4,
       "companies": [
         "Spin",
         "Veo"
       ],
       "first_detected_at": "2026-08-31T00:15:56+00:00",
-      "last_seen_at": "2026-12-06T06:03:17+00:00",
-      "snapshot_count": 78,
-      "active": false
+      "last_seen_at": "2026-12-09T23:19:11+00:00",
+      "snapshot_count": 84,
+      "active": true
     },
     {
       "id": "PILEUP-0605",
@@ -8982,16 +9024,16 @@
     },
     {
       "id": "PILEUP-0610",
-      "lat": 40.00457355,
-      "lng": -83.013781575,
+      "lat": 40.004646574999995,
+      "lng": -83.013608525,
       "vehicle_count": 4,
       "companies": [
         "Spin",
         "Veo"
       ],
       "first_detected_at": "2026-08-31T00:15:56+00:00",
-      "last_seen_at": "2026-11-27T23:55:05+00:00",
-      "snapshot_count": 121,
+      "last_seen_at": "2026-12-09T17:46:51+00:00",
+      "snapshot_count": 122,
       "active": false
     },
     {
@@ -9076,7 +9118,7 @@
       "first_detected_at": "2026-08-31T16:05:33+00:00",
       "last_seen_at": "2026-12-08T20:13:12+00:00",
       "snapshot_count": 135,
-      "active": true
+      "active": false
     },
     {
       "id": "PILEUP-0617",
@@ -9402,16 +9444,16 @@
     },
     {
       "id": "PILEUP-0640",
-      "lat": 40.00305215714286,
-      "lng": -83.03273454285714,
+      "lat": 40.003057885714284,
+      "lng": -83.03275884285713,
       "vehicle_count": 7,
       "companies": [
         "Spin",
         "Veo"
       ],
       "first_detected_at": "2026-09-03T22:01:25+00:00",
-      "last_seen_at": "2026-12-08T20:13:12+00:00",
-      "snapshot_count": 81,
+      "last_seen_at": "2026-12-09T23:19:11+00:00",
+      "snapshot_count": 87,
       "active": true
     },
     {
@@ -10256,17 +10298,17 @@
     },
     {
       "id": "PILEUP-0701",
-      "lat": 39.999819583333334,
-      "lng": -83.00587715,
+      "lat": 39.99983998333333,
+      "lng": -83.0058647,
       "vehicle_count": 4,
       "companies": [
         "Spin",
         "Veo"
       ],
       "first_detected_at": "2026-09-06T23:34:54+00:00",
-      "last_seen_at": "2026-12-08T20:13:12+00:00",
-      "snapshot_count": 17,
-      "active": true
+      "last_seen_at": "2026-12-09T06:31:01+00:00",
+      "snapshot_count": 20,
+      "active": false
     },
     {
       "id": "PILEUP-0702",
@@ -10340,17 +10382,17 @@
     },
     {
       "id": "PILEUP-0707",
-      "lat": 39.998808479999994,
-      "lng": -83.03857939999999,
-      "vehicle_count": 5,
+      "lat": 39.99881680833333,
+      "lng": -83.03852437500001,
+      "vehicle_count": 4,
       "companies": [
         "Spin",
         "Veo"
       ],
       "first_detected_at": "2026-09-07T19:36:06+00:00",
-      "last_seen_at": "2026-12-04T16:50:41+00:00",
-      "snapshot_count": 49,
-      "active": false
+      "last_seen_at": "2026-12-09T23:19:11+00:00",
+      "snapshot_count": 55,
+      "active": true
     },
     {
       "id": "PILEUP-0708",
@@ -10620,16 +10662,16 @@
     },
     {
       "id": "PILEUP-0727",
-      "lat": 40.001769525,
-      "lng": -83.01463090000001,
-      "vehicle_count": 4,
+      "lat": 40.001820679999994,
+      "lng": -83.01462209333333,
+      "vehicle_count": 5,
       "companies": [
         "Spin",
         "Veo"
       ],
       "first_detected_at": "2026-09-10T18:56:37+00:00",
-      "last_seen_at": "2026-12-01T22:26:16+00:00",
-      "snapshot_count": 108,
+      "last_seen_at": "2026-12-09T09:58:08+00:00",
+      "snapshot_count": 112,
       "active": false
     },
     {
@@ -10956,16 +10998,16 @@
     },
     {
       "id": "PILEUP-0751",
-      "lat": 40.000094479999994,
-      "lng": -83.01543472,
-      "vehicle_count": 5,
+      "lat": 40.00039275,
+      "lng": -83.015455825,
+      "vehicle_count": 4,
       "companies": [
         "Spin",
         "Veo"
       ],
       "first_detected_at": "2026-09-13T13:16:28+00:00",
-      "last_seen_at": "2026-11-20T16:55:10+00:00",
-      "snapshot_count": 74,
+      "last_seen_at": "2026-12-09T17:46:51+00:00",
+      "snapshot_count": 75,
       "active": false
     },
     {
@@ -11362,16 +11404,16 @@
     },
     {
       "id": "PILEUP-0780",
-      "lat": 39.99198320441716,
-      "lng": -83.00657573886694,
-      "vehicle_count": 15,
+      "lat": 39.99195202735173,
+      "lng": -83.00649679997646,
+      "vehicle_count": 14,
       "companies": [
         "Spin",
         "Veo"
       ],
       "first_detected_at": "2026-09-18T03:28:33+00:00",
-      "last_seen_at": "2026-12-07T14:59:03+00:00",
-      "snapshot_count": 369,
+      "last_seen_at": "2026-12-09T09:58:08+00:00",
+      "snapshot_count": 372,
       "active": false
     },
     {
@@ -11460,16 +11502,16 @@
     },
     {
       "id": "PILEUP-0787",
-      "lat": 40.00582366,
-      "lng": -83.01962384000001,
-      "vehicle_count": 5,
+      "lat": 40.005751375,
+      "lng": -83.01964445,
+      "vehicle_count": 4,
       "companies": [
         "Spin",
         "Veo"
       ],
       "first_detected_at": "2026-09-18T18:51:55+00:00",
-      "last_seen_at": "2026-12-05T17:00:25+00:00",
-      "snapshot_count": 19,
+      "last_seen_at": "2026-12-09T09:58:08+00:00",
+      "snapshot_count": 20,
       "active": false
     },
     {
@@ -11610,7 +11652,7 @@
       "first_detected_at": "2026-09-19T16:32:01+00:00",
       "last_seen_at": "2026-12-08T20:13:12+00:00",
       "snapshot_count": 3,
-      "active": true
+      "active": false
     },
     {
       "id": "PILEUP-0798",
@@ -12090,17 +12132,17 @@
     },
     {
       "id": "PILEUP-0832",
-      "lat": 40.003388725,
-      "lng": -83.010991075,
+      "lat": 40.003437875,
+      "lng": -83.01096257500001,
       "vehicle_count": 4,
       "companies": [
         "Spin",
         "Veo"
       ],
       "first_detected_at": "2026-09-21T20:16:48+00:00",
-      "last_seen_at": "2026-10-28T15:01:29+00:00",
-      "snapshot_count": 74,
-      "active": false
+      "last_seen_at": "2026-12-09T23:19:11+00:00",
+      "snapshot_count": 75,
+      "active": true
     },
     {
       "id": "PILEUP-0833",
@@ -12286,16 +12328,16 @@
     },
     {
       "id": "PILEUP-0846",
-      "lat": 39.96900465833333,
-      "lng": -83.00400257500002,
-      "vehicle_count": 4,
+      "lat": 39.96897220877194,
+      "lng": -83.0039095,
+      "vehicle_count": 19,
       "companies": [
         "Spin",
         "Veo"
       ],
       "first_detected_at": "2026-09-25T00:20:39+00:00",
-      "last_seen_at": "2026-12-08T10:00:44+00:00",
-      "snapshot_count": 54,
+      "last_seen_at": "2026-12-09T17:46:51+00:00",
+      "snapshot_count": 56,
       "active": false
     },
     {
@@ -13126,17 +13168,17 @@
     },
     {
       "id": "PILEUP-0906",
-      "lat": 40.004105200000005,
-      "lng": -83.014632375,
-      "vehicle_count": 4,
+      "lat": 40.003959928571426,
+      "lng": -83.01449750000002,
+      "vehicle_count": 7,
       "companies": [
         "Spin",
         "Veo"
       ],
       "first_detected_at": "2026-09-30T20:32:40+00:00",
-      "last_seen_at": "2026-11-25T14:06:37+00:00",
-      "snapshot_count": 82,
-      "active": false
+      "last_seen_at": "2026-12-09T23:19:11+00:00",
+      "snapshot_count": 84,
+      "active": true
     },
     {
       "id": "PILEUP-0907",
@@ -13154,16 +13196,16 @@
     },
     {
       "id": "PILEUP-0908",
-      "lat": 40.002327824999995,
-      "lng": -83.015506525,
+      "lat": 40.00237331666667,
+      "lng": -83.015507875,
       "vehicle_count": 4,
       "companies": [
         "Spin",
         "Veo"
       ],
       "first_detected_at": "2026-10-01T04:29:20+00:00",
-      "last_seen_at": "2026-12-07T21:40:58+00:00",
-      "snapshot_count": 128,
+      "last_seen_at": "2026-12-09T06:31:01+00:00",
+      "snapshot_count": 131,
       "active": false
     },
     {
@@ -13476,16 +13518,16 @@
     },
     {
       "id": "PILEUP-0931",
-      "lat": 39.99853445833333,
-      "lng": -83.021473625,
+      "lat": 39.99875645833333,
+      "lng": -83.021467475,
       "vehicle_count": 4,
       "companies": [
         "Spin",
         "Veo"
       ],
       "first_detected_at": "2026-10-05T17:04:08+00:00",
-      "last_seen_at": "2026-11-29T00:58:42+00:00",
-      "snapshot_count": 61,
+      "last_seen_at": "2026-12-09T06:31:01+00:00",
+      "snapshot_count": 62,
       "active": false
     },
     {
@@ -13994,16 +14036,16 @@
     },
     {
       "id": "PILEUP-0968",
-      "lat": 40.008835225000006,
-      "lng": -83.00063477500001,
+      "lat": 40.00882155,
+      "lng": -83.00066305,
       "vehicle_count": 4,
       "companies": [
         "Spin",
         "Veo"
       ],
       "first_detected_at": "2026-10-12T04:37:52+00:00",
-      "last_seen_at": "2026-11-26T04:00:31+00:00",
-      "snapshot_count": 15,
+      "last_seen_at": "2026-12-09T06:31:01+00:00",
+      "snapshot_count": 16,
       "active": false
     },
     {
@@ -14176,17 +14218,17 @@
     },
     {
       "id": "PILEUP-0981",
-      "lat": 40.00215141527777,
-      "lng": -83.01554229166666,
-      "vehicle_count": 12,
+      "lat": 40.00222021111111,
+      "lng": -83.015424025,
+      "vehicle_count": 6,
       "companies": [
         "Spin",
         "Veo"
       ],
       "first_detected_at": "2026-10-15T19:42:14+00:00",
-      "last_seen_at": "2026-12-08T20:13:12+00:00",
-      "snapshot_count": 105,
-      "active": true
+      "last_seen_at": "2026-12-09T09:58:08+00:00",
+      "snapshot_count": 106,
+      "active": false
     },
     {
       "id": "PILEUP-0982",
@@ -14610,16 +14652,16 @@
     },
     {
       "id": "PILEUP-1012",
-      "lat": 40.0055709,
-      "lng": -83.00910585,
+      "lat": 40.0058554,
+      "lng": -83.009357875,
       "vehicle_count": 4,
       "companies": [
         "Spin",
         "Veo"
       ],
       "first_detected_at": "2026-10-21T09:16:41+00:00",
-      "last_seen_at": "2026-12-02T05:39:48+00:00",
-      "snapshot_count": 12,
+      "last_seen_at": "2026-12-09T09:58:08+00:00",
+      "snapshot_count": 14,
       "active": false
     },
     {
@@ -14988,17 +15030,17 @@
     },
     {
       "id": "PILEUP-1039",
-      "lat": 40.001039325,
-      "lng": -83.01186497500001,
-      "vehicle_count": 4,
+      "lat": 40.00116887142857,
+      "lng": -83.0118463,
+      "vehicle_count": 7,
       "companies": [
         "Spin",
         "Veo"
       ],
       "first_detected_at": "2026-10-28T20:47:03+00:00",
-      "last_seen_at": "2026-12-03T17:49:05+00:00",
-      "snapshot_count": 36,
-      "active": false
+      "last_seen_at": "2026-12-09T23:19:11+00:00",
+      "snapshot_count": 37,
+      "active": true
     },
     {
       "id": "PILEUP-1040",
@@ -15016,16 +15058,16 @@
     },
     {
       "id": "PILEUP-1041",
-      "lat": 40.00284854,
-      "lng": -83.01440302,
+      "lat": 40.00281063999999,
+      "lng": -83.0148159,
       "vehicle_count": 5,
       "companies": [
         "Spin",
         "Veo"
       ],
       "first_detected_at": "2026-10-29T15:09:01+00:00",
-      "last_seen_at": "2026-12-08T20:13:12+00:00",
-      "snapshot_count": 32,
+      "last_seen_at": "2026-12-09T23:19:11+00:00",
+      "snapshot_count": 33,
       "active": true
     },
     {
@@ -15814,16 +15856,16 @@
     },
     {
       "id": "PILEUP-1098",
-      "lat": 40.01588886666667,
-      "lng": -83.03060331666667,
-      "vehicle_count": 6,
+      "lat": 40.0158965125,
+      "lng": -83.03056527499999,
+      "vehicle_count": 8,
       "companies": [
         "Spin",
         "Veo"
       ],
       "first_detected_at": "2026-11-14T11:20:54+00:00",
-      "last_seen_at": "2026-12-08T20:13:12+00:00",
-      "snapshot_count": 111,
+      "last_seen_at": "2026-12-09T23:19:11+00:00",
+      "snapshot_count": 117,
       "active": true
     },
     {
@@ -16360,16 +16402,16 @@
     },
     {
       "id": "PILEUP-1137",
-      "lat": 40.002744680000006,
-      "lng": -83.01547076,
-      "vehicle_count": 5,
+      "lat": 40.002717700000005,
+      "lng": -83.01551951428571,
+      "vehicle_count": 7,
       "companies": [
         "Spin",
         "Veo"
       ],
       "first_detected_at": "2026-12-03T17:49:05+00:00",
-      "last_seen_at": "2026-12-08T20:13:12+00:00",
-      "snapshot_count": 5,
+      "last_seen_at": "2026-12-09T23:19:11+00:00",
+      "snapshot_count": 9,
       "active": true
     },
     {
@@ -16483,6 +16525,34 @@
       "last_seen_at": "2026-12-08T15:21:43+00:00",
       "snapshot_count": 3,
       "active": false
+    },
+    {
+      "id": "PILEUP-1146",
+      "lat": 39.99160375833333,
+      "lng": -83.009168425,
+      "vehicle_count": 4,
+      "companies": [
+        "Spin",
+        "Veo"
+      ],
+      "first_detected_at": "2026-12-09T17:46:51+00:00",
+      "last_seen_at": "2026-12-09T17:46:51+00:00",
+      "snapshot_count": 1,
+      "active": false
+    },
+    {
+      "id": "PILEUP-1147",
+      "lat": 39.945827661904765,
+      "lng": -82.99304373333334,
+      "vehicle_count": 7,
+      "companies": [
+        "Spin",
+        "Veo"
+      ],
+      "first_detected_at": "2026-12-09T23:19:11+00:00",
+      "last_seen_at": "2026-12-09T23:19:11+00:00",
+      "snapshot_count": 1,
+      "active": true
     }
   ],
   "method": {
